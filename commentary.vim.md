@@ -1,4 +1,4 @@
-[vim-commentary][1] is a plugin you can use to comment stuff out.
+[commentary.vim][1] is a plugin you can use to comment stuff out.
 
 You can use the plugin if you like it, but the behavior is already provided by VS Code so ideally you would just use these services. `vscode-neovim` has built-in commands to make it easier to do just that.
 
