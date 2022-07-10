@@ -1,3 +1,6 @@
+## Table of Contents
+
+- [Table of Contents](#table-of-contents)
 - [quick-scope](#quick-scope)
 - [vim-sandwich](#vim-sandwich)
   - [Related issues](#related-issues)
