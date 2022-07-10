@@ -5,6 +5,7 @@
 - [vim-sandwich](#vim-sandwich)
   - [Related issues](#related-issues)
 - [vim-easymotion](#vim-easymotion)
+- [vim-commentary](#vim-commentary)
 
 ## quick-scope
 
@@ -62,6 +63,8 @@ There are a few known limitations:
 -   _overwin_ motions won't work because windows in VS Code are different from those in Neovim
 
 Happy jumping!
+
+## vim-commentary
 
 [commentary.vim](https://github.com/tpope/vim-commentary) is a plugin you can use to comment stuff out.
 
