@@ -1,5 +1,3 @@
-- [VSCode configuration](#vscode-configuration)
-  - [Keyboard Quickfix](#keyboard-quickfix)
 - [Neovim configuration](#neovim-configuration)
   - [Invoking VSCode actions from neovim](#invoking-vscode-actions-from-neovim)
     - [Examples](#examples)
@@ -8,43 +6,9 @@
   - [Jumplist](#jumplist)
   - [Wildmenu completion](#wildmenu-completion)
   - [Multiple cursors](#multiple-cursors)
+  - [Keyboard Quickfix](#keyboard-quickfix)
 - [Troubleshooting](#troubleshooting)
   - [Performance problems](#performance-problems)
-
-## VSCode configuration
-
--   The extension works best if `editor.scrollBeyondLastLine` is disabled.
--   To have the explorer keybindings work, you will need to set `"workbench.list.automaticKeyboardNavigation": false`.
-    Note that this will disable the filtering in the explorer that occurs when you usually start typing.
--   On a Mac, the <kbd>h</kbd>, <kbd>j</kbd>, <kbd>k</kbd> and <kbd>l</kbd> movement keys may not repeat when held, to
-    fix this open Terminal and execute the following command:
-    `defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false`.
-
-### Keyboard Quickfix
-
-By default, the quickfix menu can be opened using <kbd>z=</kbd> or <kbd>C-.</kbd>. However, it is currently
-[not possible](https://github.com/microsoft/vscode/issues/55111) to add mappings to the quickfix menu, so it can only be
-navigated with arrow keys. A
-[workaround vscode extension](https://marketplace.visualstudio.com/items?itemName=pascalsenn.keyboard-quickfix) has been
-made to use the quick open menu, which can be navigated with custom bindings.
-
-To use, install the
-[keyboard-quickfix](https://marketplace.visualstudio.com/items?itemName=pascalsenn.keyboard-quickfix) extension, and add
-to your keybindings.json:
-
-```jsonc
-{
-    "key": "ctrl+.",
-    "command": "keyboard-quickfix.openQuickFix",
-    "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
-},
-```
-
-and add to your init.vim:
-
-```vim
-nnoremap z= <Cmd>call VSCodeNotify('keyboard-quickfix.openQuickFix')<CR>
-```
 
 ## Neovim configuration
 
@@ -165,7 +129,33 @@ To spawn multiple cursors from visual line/block modes type <kbd>ma</kbd>/<kbd>m
 
 See gif in action:
 
-![multicursors](/images/multicursor.gif)
+![multicursors](https://github.com/vscode-neovim/vscode-neovim/blob/master/images/multicursor.gif)
+
+### Keyboard Quickfix
+
+By default, the quickfix menu can be opened using <kbd>z=</kbd> or <kbd>C-.</kbd>. However, it is currently
+[not possible](https://github.com/microsoft/vscode/issues/55111) to add mappings to the quickfix menu, so it can only be
+navigated with arrow keys. A
+[workaround vscode extension](https://marketplace.visualstudio.com/items?itemName=pascalsenn.keyboard-quickfix) has been
+made to use the quick open menu, which can be navigated with custom bindings.
+
+To use, install the
+[keyboard-quickfix](https://marketplace.visualstudio.com/items?itemName=pascalsenn.keyboard-quickfix) extension, and add
+to your keybindings.json:
+
+```jsonc
+{
+    "key": "ctrl+.",
+    "command": "keyboard-quickfix.openQuickFix",
+    "when": "editorHasCodeActionsProvider && editorTextFocus && !editorReadonly"
+},
+```
+
+and add to your init.vim:
+
+```vim
+nnoremap z= <Cmd>call VSCodeNotify('keyboard-quickfix.openQuickFix')<CR>
+```
 
 ## Troubleshooting
 

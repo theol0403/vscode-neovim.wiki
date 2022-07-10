@@ -47,13 +47,20 @@ Plug 'easymotion/vim-easymotion', Cond(!exists('g:vscode'))
 Plug 'asvetliakov/vim-easymotion', Cond(exists('g:vscode'), { 'as': 'vsc-easymotion' })
 ```
 
-For tips regarding certain plugins, see the [plugins page](plugins).
+See [plugins](plugins) for tips on configuring vim plugins.
 
 ## VSCode configuration
 
 See [tips](tips) for information regarding recommended VSCode configuration.
 
 See [bindings](bindings) for a list of default VSCode bindings and commands.
+
+-   The extension works best if `editor.scrollBeyondLastLine` is disabled.
+-   To have the explorer keybindings work, you will need to set `"workbench.list.automaticKeyboardNavigation": false`.
+    Note that this will disable the filtering in the explorer that occurs when you usually start typing.
+-   On a Mac, the <kbd>h</kbd>, <kbd>j</kbd>, <kbd>k</kbd> and <kbd>l</kbd> movement keys may not repeat when held, to
+    fix this open Terminal and execute the following command:
+    `defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false`.
 
 ### Custom keybindings
 
