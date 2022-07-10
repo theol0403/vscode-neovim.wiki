@@ -1,4 +1,7 @@
-# Plugins
+- [quick-scope](#quick-scope)
+- [vim-sandwich](#vim-sandwich)
+  - [Related issues](#related-issues)
+- [vim-easymotion](#vim-easymotion)
 
 ## quick-scope
 

@@ -1,4 +1,13 @@
-# Bindings
+- [VSCode specific bindings](#vscode-specific-bindings)
+  - [Editor command](#editor-command)
+  - [Explorer/list navigation](#explorerlist-navigation)
+  - [Explorer file manipulation](#explorer-file-manipulation)
+- [File management](#file-management)
+- [Tab management](#tab-management)
+- [Buffer/window management](#bufferwindow-management)
+- [Insert mode special keys](#insert-mode-special-keys)
+- [Normal mode control keys](#normal-mode-control-keys)
+- [Cmdline special keys](#cmdline-special-keys)
 
 These are the default commands and bindings available for file/scroll/window/tab management.
 

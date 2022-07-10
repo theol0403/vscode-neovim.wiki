@@ -1,21 +1,15 @@
-# Tips
-
--   [Tips](#tips)
--   [VSCode configuration](#vscode-configuration)
--   [mac key repeat](#mac-key-repeat)
--   [configuration](#configuration)
--   [explorer navigation](#explorer-navigation)
-    -   [Keyboard Quickfix](#keyboard-quickfix)
--   [Troubleshooting](#troubleshooting)
--   [command 'type' alredy exists](#command-type-alredy-exists)
-    -   [Performance problems](#performance-problems)
-    -   [Invoking VSCode actions from neovim](#invoking-vscode-actions-from-neovim)
-        -   [Examples](#examples)
-        -   [VSCode specific differences](#vscode-specific-differences)
-        -   [Custom escape keys](#custom-escape-keys)
-        -   [Jumplist](#jumplist)
-        -   [Wildmenu completion](#wildmenu-completion)
-        -   [Multiple cursors](#multiple-cursors)
+- [VSCode configuration](#vscode-configuration)
+  - [Keyboard Quickfix](#keyboard-quickfix)
+- [Neovim configuration](#neovim-configuration)
+  - [Invoking VSCode actions from neovim](#invoking-vscode-actions-from-neovim)
+    - [Examples](#examples)
+- [Features](#features)
+  - [Composite escape keys](#composite-escape-keys)
+  - [Jumplist](#jumplist)
+  - [Wildmenu completion](#wildmenu-completion)
+  - [Multiple cursors](#multiple-cursors)
+- [Troubleshooting](#troubleshooting)
+  - [Performance problems](#performance-problems)
 
 ## VSCode configuration
 

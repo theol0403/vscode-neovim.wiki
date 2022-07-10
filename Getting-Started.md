@@ -1,4 +1,8 @@
-# Getting Started
+- [Installation](#installation)
+- [Neovim configuration](#neovim-configuration)
+- [VSCode configuration](#vscode-configuration)
+  - [Custom keybindings](#custom-keybindings)
+- [VSCode specific differences](#vscode-specific-differences)
 
 ## Installation
 
